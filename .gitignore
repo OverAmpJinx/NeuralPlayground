@@ -17,4 +17,6 @@ __pycache__/
 
 # data
 test_32x32.mat
-train_32x32.matdata/
+train_32x32.mat
+data/
+
